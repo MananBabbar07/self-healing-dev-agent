@@ -1,0 +1,19 @@
+# Security (CRITICAL)
+.env
+
+# Virtual Environments
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Ignore the AI's temporary generated code (Optional, but keeps history clean)
+workspace/solution.py
+workspace/test_suite.py
