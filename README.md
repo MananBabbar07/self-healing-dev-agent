@@ -7,8 +7,6 @@
 
 > An autonomous MLOps pipeline that writes code, generates rigorous unit tests, executes them in a local sandbox, and **recursively fixes its own bugs** based on terminal tracebacks — with zero human intervention.
 
-🎥 **[Watch the 60-Second Demo](#)** *(Add your Loom or YouTube link here)*
-
 ---
 
 ## 🧠 System Architecture
