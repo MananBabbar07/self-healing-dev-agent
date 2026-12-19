@@ -1,4 +1,4 @@
-# 🤖 AutoDebug: Self-Healing Development Agent
+### AutoDebug: Self-Healing Development Agent
 
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-green.svg)](https://openai.com/)
@@ -9,7 +9,7 @@
 
 ---
 
-## 🧠 System Architecture
+###  System Architecture
 
 AutoDebug implements a **Closed-Loop Execution Environment** with strict **Separation of Concerns (SoC)**. Four isolated agents, managed by a central Orchestrator, work together to write, test, and self-heal code automatically.
 
@@ -30,7 +30,7 @@ User Prompt
 └─────────────────────────────────────────────────────┘
 ```
 
-### Agent Responsibilities
+## Agent Responsibilities
 
 | Agent | Role | Responsibility |
 |---|---|---|
@@ -41,7 +41,7 @@ User Prompt
 
 ---
 
-## 🛡️ Security & Sandbox
+###  Security & Sandbox
 
 Running AI-generated code locally introduces risk. AutoDebug mitigates this with a **Local Sandbox Pattern**:
 
@@ -51,7 +51,7 @@ Running AI-generated code locally introduces risk. AutoDebug mitigates this with
 
 ---
 
-## 📂 Project Structure
+###  Project Structure
 
 ```
 autodebug-agent/
